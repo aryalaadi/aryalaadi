@@ -1,4 +1,4 @@
-visit me @ [aryal.schizoid.men/](https://aryal.schizoid.men/)
+visit me @ [schizoid.men/](https://schizoid.men/)
 also visit me @ [aryalaadi.codeberg.page](https://aryalaadi.codeberg.page/)
 
 ## my public keys:
